@@ -1,8 +1,10 @@
 # Orbit
 
 A console-style home for Roblox on Windows: full-screen game art, a row of game cards,
-generated ambient music, controller support, a live server browser, and a light reskin
-of the official client. Games always run in the official Roblox player.
+generated ambient music, controller support, a live server browser with private servers,
+and a light reskin of the official client. Everyone using Orbit gets an Orbit badge that
+other Orbit players see, and Discord shows "Playing Orbit" with the game you're in.
+Games always run in the official Roblox player.
 
 Orbit is an unofficial fan project. It isn't affiliated with Roblox Corporation.
 
@@ -28,6 +30,12 @@ updates off in Settings → System.
 ## What it talks to
 
 - `roblox.com` and `rbxcdn.com`: the same web APIs and image servers the Roblox website uses.
-- This repository, for updates.
+- This repository: updates, plus announcements, badges and bans (small files signed like updates).
+- Orbit's badge server, `orbit-badges.orbit-badges.workers.dev` (Cloudflare): Orbit tells it the
+  signed-in Roblox account uses Orbit and asks which friends do, for the Orbit badge. It stores
+  only a SHA-256 hash of the account number and when it was last seen, never names. Players who
+  don't open Orbit for 60 days drop off.
+- Discord, only on your own PC (Discord's local connection), for "Playing Orbit". Settings →
+  System → Show Orbit on Discord turns it off.
 
-Nothing else: no accounts, ads or tracking.
+Nothing else: no ads or tracking.
