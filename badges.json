@@ -1,5 +1,5 @@
 {
  "orbitUpdate": 1,
- "payload": "{\"app\":\"orbit\",\"kind\":\"badges\",\"published\":\"2026-11-29T12:20:57.820Z\",\"badges\":[{\"h\":\"f83c58ebef7da786c42108b6484619b7\",\"kinds\":[\"creator\"]},{\"h\":\"86591b7b191216ef424b6152f03b487b\",\"kinds\":[\"coowner\"]}]}",
- "sig": "7eMp8tOmfqtTEc5MWRSktp3+PW48OpCI9sR+jF165jEziz9+sY+ld2RfLYUT787E8E4Bt39zjszu099Fh2NLAg=="
+ "payload": "{\"app\":\"orbit\",\"kind\":\"badges\",\"published\":\"2026-11-29T12:21:04.792Z\",\"badges\":[{\"h\":\"f83c58ebef7da786c42108b6484619b7\",\"kinds\":[\"creator\"]}]}",
+ "sig": "KpMCLMX1nUxA2HyPPYA9q7JRRrBcCiMo16ZMattgPuLJlUgof0W8F81K+FKvDlEJPyuQiTCotnUoK+vQKGJNDw=="
 }
